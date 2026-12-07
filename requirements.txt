@@ -1,0 +1,2 @@
+openai==2.29.0
+landlockpy==0.2.1
